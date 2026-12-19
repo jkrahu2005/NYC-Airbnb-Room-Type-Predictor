@@ -193,6 +193,7 @@ To test against your local server, temporarily set `API_BASE_URL` in `script.js`
 
 ---
 
-## Credits
+## Contributors & Credits
 
-This repository is mirrored from [tanishq-latent/NYC-Airbnb-Room-Type-Predictor](https://github.com/tanishq-latent/NYC-Airbnb-Room-Type-Predictor), preserving its original commit history and author attribution.
+- **Original Project Author:** [tanishq-latent](https://github.com/tanishq-latent) — ML model, FastAPI backend, frontend, and original commit history ([tanishq-latent/NYC-Airbnb-Room-Type-Predictor](https://github.com/tanishq-latent/NYC-Airbnb-Room-Type-Predictor)).
+- **Documentation & Maintenance:** [Rahul Kumar (@jkrahu2005)](https://github.com/jkrahu2005) — comprehensive `README.md` documentation and repository maintenance.
